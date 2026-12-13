@@ -1,0 +1,16 @@
+#include "Program32_4.3.h"
+
+///////////////////////////////////////////////////////
+//
+// Entry point of the application
+//
+///////////////////////////////////////////////////////
+
+int main()
+{
+    DisplayS();
+    DisplayI();
+    DisplayR();
+
+    return EXIT_SUCCESS;
+}

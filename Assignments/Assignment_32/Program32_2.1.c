@@ -1,0 +1,17 @@
+#include "Program32_2.3.h"
+
+///////////////////////////////////////////////////////
+//
+// Entry point of the application
+//
+///////////////////////////////////////////////////////
+
+int main()
+{
+    DisplayS();
+    DisplayI();
+    DisplayR();
+
+    return EXIT_SUCCESS;
+}
+
